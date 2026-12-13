@@ -1,6 +1,6 @@
-stage gfs_patched 4.7.2-stable
+stage gfs_patched 4.8-stable
 
-merge gfs_patched patches/4.7_renderer_low_latency
+merge gfs_patched patches/4.8_renderer_low_latency
 merge gfs_patched patches/4.6_physics_lerp_settings_fix
 merge gfs_patched patches/4.7_110335_gl_screen_texture_filter
 merge gfs_patched patches/4.7_60178_shadow_normal_bias_splits
